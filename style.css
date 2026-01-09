@@ -1,0 +1,17 @@
+.text {
+}
+.heading {
+  display: flex;
+  justify-content: space-around;
+  height: 25px;
+}
+.private {
+  align-items: center;
+}
+.photo {
+  width: 1400px;
+  height: 500px;
+}
+.header {
+  margin-top: 100px;
+}
