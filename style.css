@@ -21,8 +21,7 @@
 .photo {
   background-image: url(images/assets/hero-bg.png);
   height: 500px;
-  width: 1450px;
-  margin-left: 50px;
+  width: 1350px;
 }
 .header {
   margin-top: px;
@@ -81,15 +80,16 @@ a {
 }
 .icons {
   display: flex;
-  justify-content: space-between;
-  margin-top: 40px;
+  margin-top: 3 0px;
   padding: 50px;
-  height: 600px;
-  background-color: #ffffff;
+  height: 300px;
+  width: 90%;
+  gap: 25px;
+  max-width: 0 auto;
 }
 .Vector {
   text-align: center;
-  border-radius: 10px;
+  box-shadow: 0 3px 40px 0 #00000045;
 }
 .point {
   font-size: 15px;
@@ -129,4 +129,20 @@ a {
 
 .note {
   border-radius: 50%;
+  margin-top: 25px;
+}
+.roboto {
+  margin-top: 50px;
+}
+.logo-footer {
+}
+
+.header {
+  text-align: right;
+}
+.must {
+  background-color: #093f57;
+  height: 350px;
+  width: 1500px;
+  color: white;
 }
