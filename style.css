@@ -116,9 +116,8 @@ a {
   height: 250px;
   width: 1300px;
   background-color: #f7f6f2;
-  margin-top: 70px;
-  align-items: center;
   margin-bottom: 40px;
+  padding-right: 100px;
 }
 
 .Capture {
@@ -145,4 +144,21 @@ a {
   height: 350px;
   width: 1500px;
   color: white;
+}
+.Social {
+  background-color: #093f57;
+  height: 400px;
+  width: 1300px;
+  padding-right: 100px;
+}
+.assets {
+  margin-left: 100px;
+}
+.none {
+  text-align: center;
+  justify-content: center;
+  margin-top: 120px;
+}
+.lop {
+  margin-left: 1000px;
 }
