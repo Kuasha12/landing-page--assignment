@@ -1,3 +1,8 @@
+* {
+  font-family: "Roboto", sans-serif;
+  font-style: normal;
+}
+
 .text {
   display: flex;
   align-items: center;
@@ -16,7 +21,7 @@
 .photo {
   background-image: url(images/assets/hero-bg.png);
   height: 500px;
-  width: 1400px;
+  width: 1450px;
   margin-left: 50px;
 }
 .header {
@@ -26,7 +31,7 @@ a {
   text-decoration: none;
 }
 .btn {
-  background-color: green;
+  background-color: #30b868;
   color: white;
   padding: 10px;
   border-radius: 5px;
@@ -48,7 +53,7 @@ a {
   border-radius: 25px;
   padding: 10px;
   border: none;
-  color: green;
+  color: #30b868;
 }
 .see-btn {
   color: white;
@@ -56,4 +61,72 @@ a {
   border-radius: 5px;
   background-color: rgb(153, 146, 146);
   border: none;
+}
+
+.heading {
+  font-size: 30px;
+}
+.private {
+  font-size: 15px;
+  color: white;
+}
+.notes {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.learning {
+  font-size: 15px;
+  color: gray;
+}
+.icons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+  padding: 50px;
+  height: 600px;
+  background-color: #ffffff;
+}
+.Vector {
+  text-align: center;
+  border-radius: 10px;
+}
+.point {
+  font-size: 15px;
+  color: gray;
+}
+.toper {
+  text-align: left;
+  position: relative;
+  justify-content: space-around;
+  display: flex;
+}
+.banner-pic {
+  padding-left: 100px;
+}
+.solution {
+  text-align: left;
+  padding: 100px;
+  font-size: 20pxpx;
+}
+.more {
+  justify-content: center;
+  text-align: center;
+  padding-top: 60px;
+  height: 250px;
+  width: 1300px;
+  background-color: #f7f6f2;
+  margin-top: 70px;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.Capture {
+  display: flex;
+  align-items: center;
+  gap: 0;
+}
+
+.note {
+  border-radius: 50%;
 }
