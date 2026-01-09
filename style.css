@@ -1,17 +1,59 @@
 .text {
-}
-.heading {
   display: flex;
+  align-items: center;
   justify-content: space-around;
-  height: 25px;
 }
-.private {
+.items {
+  display: flex;
+  gap: 30px;
+}
+
+#banner-section {
+  display: flex;
+  justify-content: center;
   align-items: center;
 }
 .photo {
-  width: 1400px;
+  background-image: url(images/assets/hero-bg.png);
   height: 500px;
+  width: 1400px;
+  margin-left: 50px;
 }
 .header {
-  margin-top: 100px;
+  margin-top: px;
+}
+a {
+  text-decoration: none;
+}
+.btn {
+  background-color: green;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  border: none;
+}
+.btn:hover {
+  cursor: pointer;
+  background-color: rgb(20, 149, 20);
+}
+
+.early-btn {
+  text-align: center;
+}
+.btn-2 {
+  text-align: center;
+}
+
+.access-btn {
+  border-radius: 25px;
+  padding: 10px;
+  border: none;
+  color: green;
+}
+.see-btn {
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+  background-color: rgb(153, 146, 146);
+  border: none;
 }
